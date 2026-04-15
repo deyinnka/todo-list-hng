@@ -1,0 +1,143 @@
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&display=swap');
+* {
+           font-family: 'Manrope';
+        }
+body {
+            margin: 0;
+            background: #f1f5f9;
+            display: flex;
+            justify-content: center;
+            padding: 20px;
+        }
+
+        article {
+            background: #ffffff;
+            align-self: center;
+            width: 100%;
+            max-width: 480px;
+            border-radius: 16px;
+            padding: 20px;
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.05);
+        }
+
+        .left-border {
+            border-left: 6px solid #ec4899;
+            /* pink like design */
+            padding-left: 12px;
+        }
+
+        h3 {
+            margin: 0;
+            font-size: 18px;
+        }
+
+        .completed h3 {
+            text-decoration: line-through;
+            color: #94a3b8;
+        }
+
+        p {
+            margin: 6px 0 10px;
+            color: #64748b;
+            font-size: 14px;
+        }
+
+        .meta {
+            display: flex;
+            gap: 12px;
+            font-size: 13px;
+            color: #64748b;
+            margin-bottom: 10px;
+        }
+
+        .badge {
+            font-size: 11px;
+            padding: 4px 10px;
+            border-radius: 999px;
+            font-weight: 600;
+        }
+
+        .urgent {
+            background: #fce7f3;
+            color: #be185d;
+        }
+
+        .pending {
+            background: #e5e7eb;
+            color: #374151;
+        }
+
+        .status {
+            margin-left: auto;
+            font-weight: 600;
+            font-size: 13px;
+        }
+
+        .top-row {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        label {
+            cursor: pointer;
+        }
+
+        input[type="checkbox"] {
+            width: 18px;
+            height: 18px;
+            cursor: pointer;
+        }
+
+        .time-row {
+            display: flex;
+            justify-content: space-between;
+            font-size: 13px;
+            color: #64748b;
+            margin-top: 6px;
+        }
+
+        ul {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 6px;
+            list-style: none;
+            padding: 0;
+            margin: 12px 0;
+        }
+
+        li {
+            background: #eef2ff;
+            color: #3730a3;
+            padding: 4px 8px;
+            border-radius: 999px;
+            font-size: 12px;
+        }
+
+        .actions {
+            display: flex;
+            gap: 10px;
+        }
+
+        button {
+            flex: 1;
+            padding: 8px;
+            border-radius: 8px;
+            border: none;
+            cursor: pointer;
+            font-weight: 600;
+        }
+
+        button:focus {
+            outline: 2px solid black;
+        }
+
+        .edit {
+            background: #6366f1;
+            color: white;
+        }
+
+        .delete {
+            background: #ef4444;
+            color: white;
+        }
